@@ -1,0 +1,857 @@
+{
+ "student": [
+  {
+   "username": "student001",
+   "password": "MDhUrJdZ",
+   "name": "Student 001",
+   "id": "2026-1001",
+   "program": "G7"
+  },
+  {
+   "username": "student002",
+   "password": "MA9fGPhP",
+   "name": "Student 002",
+   "id": "2026-1002",
+   "program": "G7"
+  },
+  {
+   "username": "student003",
+   "password": "Z7LWt7V5",
+   "name": "Student 003",
+   "id": "2026-1003",
+   "program": "G7"
+  },
+  {
+   "username": "student004",
+   "password": "LZdbPprc",
+   "name": "Student 004",
+   "id": "2026-1004",
+   "program": "G7"
+  },
+  {
+   "username": "student005",
+   "password": "9w3FNMwS",
+   "name": "Student 005",
+   "id": "2026-1005",
+   "program": "G7"
+  },
+  {
+   "username": "student006",
+   "password": "Ln8fJVWY",
+   "name": "Student 006",
+   "id": "2026-1006",
+   "program": "G7"
+  },
+  {
+   "username": "student007",
+   "password": "sg3MfJm9",
+   "name": "Student 007",
+   "id": "2026-1007",
+   "program": "G7"
+  },
+  {
+   "username": "student008",
+   "password": "NXwFDKrv",
+   "name": "Student 008",
+   "id": "2026-1008",
+   "program": "G7"
+  },
+  {
+   "username": "student009",
+   "password": "RDaSR6V9",
+   "name": "Student 009",
+   "id": "2026-1009",
+   "program": "G7"
+  },
+  {
+   "username": "student010",
+   "password": "mrKtivrw",
+   "name": "Student 010",
+   "id": "2026-1010",
+   "program": "G7"
+  },
+  {
+   "username": "student011",
+   "password": "eyb2vh4B",
+   "name": "Student 011",
+   "id": "2026-1011",
+   "program": "G7"
+  },
+  {
+   "username": "student012",
+   "password": "eiMGRA79",
+   "name": "Student 012",
+   "id": "2026-1012",
+   "program": "G7"
+  },
+  {
+   "username": "student013",
+   "password": "CNEHDbJE",
+   "name": "Student 013",
+   "id": "2026-1013",
+   "program": "G7"
+  },
+  {
+   "username": "student014",
+   "password": "dHwNAV54",
+   "name": "Student 014",
+   "id": "2026-1014",
+   "program": "G7"
+  },
+  {
+   "username": "student015",
+   "password": "vgcZuqdt",
+   "name": "Student 015",
+   "id": "2026-1015",
+   "program": "G7"
+  },
+  {
+   "username": "student016",
+   "password": "P269rSTi",
+   "name": "Student 016",
+   "id": "2026-1016",
+   "program": "G7"
+  },
+  {
+   "username": "student017",
+   "password": "PqVeL489",
+   "name": "Student 017",
+   "id": "2026-1017",
+   "program": "G7"
+  },
+  {
+   "username": "student018",
+   "password": "XCCkvuzy",
+   "name": "Student 018",
+   "id": "2026-1018",
+   "program": "G7"
+  },
+  {
+   "username": "student019",
+   "password": "5ZUUZPt7",
+   "name": "Student 019",
+   "id": "2026-1019",
+   "program": "G7"
+  },
+  {
+   "username": "student020",
+   "password": "Zfyz8cFR",
+   "name": "Student 020",
+   "id": "2026-1020",
+   "program": "G7"
+  },
+  {
+   "username": "student021",
+   "password": "Yd9cPhDb",
+   "name": "Student 021",
+   "id": "2026-1021",
+   "program": "G7"
+  },
+  {
+   "username": "student022",
+   "password": "gUQBd8NE",
+   "name": "Student 022",
+   "id": "2026-1022",
+   "program": "G7"
+  },
+  {
+   "username": "student023",
+   "password": "mYa4j5n4",
+   "name": "Student 023",
+   "id": "2026-1023",
+   "program": "G7"
+  },
+  {
+   "username": "student024",
+   "password": "LadmYWZ3",
+   "name": "Student 024",
+   "id": "2026-1024",
+   "program": "G7"
+  },
+  {
+   "username": "student025",
+   "password": "vhRpQim5",
+   "name": "Student 025",
+   "id": "2026-1025",
+   "program": "G7"
+  },
+  {
+   "username": "student026",
+   "password": "RszRQhp2",
+   "name": "Student 026",
+   "id": "2026-1026",
+   "program": "G7"
+  },
+  {
+   "username": "student027",
+   "password": "98iameBr",
+   "name": "Student 027",
+   "id": "2026-1027",
+   "program": "G7"
+  },
+  {
+   "username": "student028",
+   "password": "4Wmfrw43",
+   "name": "Student 028",
+   "id": "2026-1028",
+   "program": "G7"
+  },
+  {
+   "username": "student029",
+   "password": "8hsxg9UG",
+   "name": "Student 029",
+   "id": "2026-1029",
+   "program": "G7"
+  },
+  {
+   "username": "student030",
+   "password": "zsgu7WPC",
+   "name": "Student 030",
+   "id": "2026-1030",
+   "program": "G7"
+  },
+  {
+   "username": "student031",
+   "password": "JR9infbC",
+   "name": "Student 031",
+   "id": "2026-1031",
+   "program": "G7"
+  },
+  {
+   "username": "student032",
+   "password": "vbqRYCUA",
+   "name": "Student 032",
+   "id": "2026-1032",
+   "program": "G7"
+  },
+  {
+   "username": "student033",
+   "password": "827xdUdA",
+   "name": "Student 033",
+   "id": "2026-1033",
+   "program": "G7"
+  },
+  {
+   "username": "student034",
+   "password": "XVgM6K5s",
+   "name": "Student 034",
+   "id": "2026-1034",
+   "program": "G7"
+  },
+  {
+   "username": "student035",
+   "password": "KZz3hFkB",
+   "name": "Student 035",
+   "id": "2026-1035",
+   "program": "G7"
+  },
+  {
+   "username": "student036",
+   "password": "UYzXqCy4",
+   "name": "Student 036",
+   "id": "2026-1036",
+   "program": "G7"
+  },
+  {
+   "username": "student037",
+   "password": "ejKArHJK",
+   "name": "Student 037",
+   "id": "2026-1037",
+   "program": "G7"
+  },
+  {
+   "username": "student038",
+   "password": "4HcPBFgN",
+   "name": "Student 038",
+   "id": "2026-1038",
+   "program": "G7"
+  },
+  {
+   "username": "student039",
+   "password": "JMjrhA4i",
+   "name": "Student 039",
+   "id": "2026-1039",
+   "program": "G7"
+  },
+  {
+   "username": "student040",
+   "password": "KekwSbeg",
+   "name": "Student 040",
+   "id": "2026-1040",
+   "program": "G7"
+  },
+  {
+   "username": "student041",
+   "password": "PBSwCzMS",
+   "name": "Student 041",
+   "id": "2026-1041",
+   "program": "G7"
+  },
+  {
+   "username": "student042",
+   "password": "iYPyGrL9",
+   "name": "Student 042",
+   "id": "2026-1042",
+   "program": "G7"
+  },
+  {
+   "username": "student043",
+   "password": "hmBbba9z",
+   "name": "Student 043",
+   "id": "2026-1043",
+   "program": "G7"
+  },
+  {
+   "username": "student044",
+   "password": "nQQ62naa",
+   "name": "Student 044",
+   "id": "2026-1044",
+   "program": "G7"
+  },
+  {
+   "username": "student045",
+   "password": "rFapcnrk",
+   "name": "Student 045",
+   "id": "2026-1045",
+   "program": "G7"
+  },
+  {
+   "username": "student046",
+   "password": "scBARrQW",
+   "name": "Student 046",
+   "id": "2026-1046",
+   "program": "G7"
+  },
+  {
+   "username": "student047",
+   "password": "TzKtJheX",
+   "name": "Student 047",
+   "id": "2026-1047",
+   "program": "G7"
+  },
+  {
+   "username": "student048",
+   "password": "MV5tbnvB",
+   "name": "Student 048",
+   "id": "2026-1048",
+   "program": "G7"
+  },
+  {
+   "username": "student049",
+   "password": "QnQNWJgs",
+   "name": "Student 049",
+   "id": "2026-1049",
+   "program": "G7"
+  },
+  {
+   "username": "student050",
+   "password": "JLxqAGwR",
+   "name": "Student 050",
+   "id": "2026-1050",
+   "program": "G7"
+  },
+  {
+   "username": "student051",
+   "password": "yyRiZ9Cp",
+   "name": "Student 051",
+   "id": "2026-1051",
+   "program": "G7"
+  },
+  {
+   "username": "student052",
+   "password": "z7CZCK7d",
+   "name": "Student 052",
+   "id": "2026-1052",
+   "program": "G7"
+  },
+  {
+   "username": "student053",
+   "password": "kWBdXzZS",
+   "name": "Student 053",
+   "id": "2026-1053",
+   "program": "G7"
+  },
+  {
+   "username": "student054",
+   "password": "ZtJDYEBP",
+   "name": "Student 054",
+   "id": "2026-1054",
+   "program": "G7"
+  },
+  {
+   "username": "student055",
+   "password": "WPNU9qQv",
+   "name": "Student 055",
+   "id": "2026-1055",
+   "program": "G7"
+  },
+  {
+   "username": "student056",
+   "password": "D4YgpvZw",
+   "name": "Student 056",
+   "id": "2026-1056",
+   "program": "G7"
+  },
+  {
+   "username": "student057",
+   "password": "eAJmQpCW",
+   "name": "Student 057",
+   "id": "2026-1057",
+   "program": "G7"
+  },
+  {
+   "username": "student058",
+   "password": "aaBMP24d",
+   "name": "Student 058",
+   "id": "2026-1058",
+   "program": "G7"
+  },
+  {
+   "username": "student059",
+   "password": "nVg8Xxei",
+   "name": "Student 059",
+   "id": "2026-1059",
+   "program": "G7"
+  },
+  {
+   "username": "student060",
+   "password": "s943J5kx",
+   "name": "Student 060",
+   "id": "2026-1060",
+   "program": "G7"
+  },
+  {
+   "username": "student061",
+   "password": "Xp4h9D7M",
+   "name": "Student 061",
+   "id": "2026-1061",
+   "program": "G7"
+  },
+  {
+   "username": "student062",
+   "password": "sbm8pKwj",
+   "name": "Student 062",
+   "id": "2026-1062",
+   "program": "G7"
+  },
+  {
+   "username": "student063",
+   "password": "Nk263Vz2",
+   "name": "Student 063",
+   "id": "2026-1063",
+   "program": "G7"
+  },
+  {
+   "username": "student064",
+   "password": "ea8k2SA9",
+   "name": "Student 064",
+   "id": "2026-1064",
+   "program": "G7"
+  },
+  {
+   "username": "student065",
+   "password": "t2VPdPbY",
+   "name": "Student 065",
+   "id": "2026-1065",
+   "program": "G7"
+  },
+  {
+   "username": "student066",
+   "password": "rPWiFaKG",
+   "name": "Student 066",
+   "id": "2026-1066",
+   "program": "G7"
+  },
+  {
+   "username": "student067",
+   "password": "kZgW4DRr",
+   "name": "Student 067",
+   "id": "2026-1067",
+   "program": "G7"
+  },
+  {
+   "username": "student068",
+   "password": "bwiSJNvy",
+   "name": "Student 068",
+   "id": "2026-1068",
+   "program": "G7"
+  },
+  {
+   "username": "student069",
+   "password": "xhaqzKZM",
+   "name": "Student 069",
+   "id": "2026-1069",
+   "program": "G7"
+  },
+  {
+   "username": "student070",
+   "password": "dSFGqhTG",
+   "name": "Student 070",
+   "id": "2026-1070",
+   "program": "G7"
+  },
+  {
+   "username": "student071",
+   "password": "MJkBJXg2",
+   "name": "Student 071",
+   "id": "2026-1071",
+   "program": "G7"
+  },
+  {
+   "username": "student072",
+   "password": "EurwGThy",
+   "name": "Student 072",
+   "id": "2026-1072",
+   "program": "G7"
+  },
+  {
+   "username": "student073",
+   "password": "7dBGyeXe",
+   "name": "Student 073",
+   "id": "2026-1073",
+   "program": "G7"
+  },
+  {
+   "username": "student074",
+   "password": "D33pjaQJ",
+   "name": "Student 074",
+   "id": "2026-1074",
+   "program": "G7"
+  },
+  {
+   "username": "student075",
+   "password": "bLbkgqjN",
+   "name": "Student 075",
+   "id": "2026-1075",
+   "program": "G7"
+  },
+  {
+   "username": "student076",
+   "password": "mTT7Pzan",
+   "name": "Student 076",
+   "id": "2026-1076",
+   "program": "G7"
+  },
+  {
+   "username": "student077",
+   "password": "u42tirGR",
+   "name": "Student 077",
+   "id": "2026-1077",
+   "program": "G7"
+  },
+  {
+   "username": "student078",
+   "password": "xU9Agk3B",
+   "name": "Student 078",
+   "id": "2026-1078",
+   "program": "G7"
+  },
+  {
+   "username": "student079",
+   "password": "PnP5eaGx",
+   "name": "Student 079",
+   "id": "2026-1079",
+   "program": "G7"
+  },
+  {
+   "username": "student080",
+   "password": "pLHe4Jr3",
+   "name": "Student 080",
+   "id": "2026-1080",
+   "program": "G7"
+  },
+  {
+   "username": "student081",
+   "password": "GLeRUibz",
+   "name": "Student 081",
+   "id": "2026-1081",
+   "program": "G7"
+  },
+  {
+   "username": "student082",
+   "password": "5ZgMSvyx",
+   "name": "Student 082",
+   "id": "2026-1082",
+   "program": "G7"
+  },
+  {
+   "username": "student083",
+   "password": "ZT24VBKh",
+   "name": "Student 083",
+   "id": "2026-1083",
+   "program": "G7"
+  },
+  {
+   "username": "student084",
+   "password": "SubkM7x3",
+   "name": "Student 084",
+   "id": "2026-1084",
+   "program": "G7"
+  },
+  {
+   "username": "student085",
+   "password": "xDkV7XKH",
+   "name": "Student 085",
+   "id": "2026-1085",
+   "program": "G7"
+  },
+  {
+   "username": "student086",
+   "password": "bvN5Vzgf",
+   "name": "Student 086",
+   "id": "2026-1086",
+   "program": "G7"
+  },
+  {
+   "username": "student087",
+   "password": "9jW3VjNX",
+   "name": "Student 087",
+   "id": "2026-1087",
+   "program": "G7"
+  },
+  {
+   "username": "student088",
+   "password": "kqdktHbU",
+   "name": "Student 088",
+   "id": "2026-1088",
+   "program": "G7"
+  },
+  {
+   "username": "student089",
+   "password": "AmVCs3NU",
+   "name": "Student 089",
+   "id": "2026-1089",
+   "program": "G7"
+  },
+  {
+   "username": "student090",
+   "password": "wAFs5tw8",
+   "name": "Student 090",
+   "id": "2026-1090",
+   "program": "G7"
+  },
+  {
+   "username": "student091",
+   "password": "ETqGi5qZ",
+   "name": "Student 091",
+   "id": "2026-1091",
+   "program": "G7"
+  },
+  {
+   "username": "student092",
+   "password": "EgbHfNFw",
+   "name": "Student 092",
+   "id": "2026-1092",
+   "program": "G7"
+  },
+  {
+   "username": "student093",
+   "password": "AHh8T33h",
+   "name": "Student 093",
+   "id": "2026-1093",
+   "program": "G7"
+  },
+  {
+   "username": "student094",
+   "password": "WjZ4ESSy",
+   "name": "Student 094",
+   "id": "2026-1094",
+   "program": "G7"
+  },
+  {
+   "username": "student095",
+   "password": "ag9Tas6v",
+   "name": "Student 095",
+   "id": "2026-1095",
+   "program": "G7"
+  },
+  {
+   "username": "student096",
+   "password": "GZAyreBn",
+   "name": "Student 096",
+   "id": "2026-1096",
+   "program": "G7"
+  },
+  {
+   "username": "student097",
+   "password": "GribPUTF",
+   "name": "Student 097",
+   "id": "2026-1097",
+   "program": "G7"
+  },
+  {
+   "username": "student098",
+   "password": "ABjeN4Vw",
+   "name": "Student 098",
+   "id": "2026-1098",
+   "program": "G7"
+  },
+  {
+   "username": "student099",
+   "password": "knvYdhU7",
+   "name": "Student 099",
+   "id": "2026-1099",
+   "program": "G7"
+  },
+  {
+   "username": "student100",
+   "password": "dYD8g9hq",
+   "name": "Student 100",
+   "id": "2026-1100",
+   "program": "G7"
+  }
+ ],
+ "admin": [
+  {
+   "username": "admin01",
+   "password": "8wmW354t",
+   "name": "Jan Regohr Villanueva"
+  },
+  {
+   "username": "admin02",
+   "password": "UEXpQcLg",
+   "name": "Rhiannah Gellian Catena"
+  },
+  {
+   "username": "admin03",
+   "password": "hdTVfp3S",
+   "name": "Loraine Mae Dalangin"
+  },
+  {
+   "username": "admin04",
+   "password": "ktbpuKqF",
+   "name": "Brian Jacob Datinguinoo"
+  },
+  {
+   "username": "admin05",
+   "password": "9CGBBe7t",
+   "name": "Sean Andrei Buquis"
+  },
+  {
+   "username": "admin06",
+   "password": "MJyxGdx8",
+   "name": "Fate Ashley Olivar"
+  }
+ ],
+ "teacher": [
+  {
+   "username": "teacher01",
+   "password": "Jbkc0qgY",
+   "name": "Teacher 01",
+   "dept": "Science"
+  },
+  {
+   "username": "teacher02",
+   "password": "ZcEMHxtX",
+   "name": "Teacher 02",
+   "dept": "Science"
+  },
+  {
+   "username": "teacher03",
+   "password": "f0s1s9gX",
+   "name": "Teacher 03",
+   "dept": "Math"
+  },
+  {
+   "username": "teacher04",
+   "password": "BLj9U3hu",
+   "name": "Teacher 04",
+   "dept": "Math"
+  },
+  {
+   "username": "teacher05",
+   "password": "4dt3o2PC",
+   "name": "Teacher 05",
+   "dept": "English"
+  },
+  {
+   "username": "teacher06",
+   "password": "PACL13hA",
+   "name": "Teacher 06",
+   "dept": "English"
+  },
+  {
+   "username": "teacher07",
+   "password": "eIPdKmtj",
+   "name": "Teacher 07",
+   "dept": "AP"
+  },
+  {
+   "username": "teacher08",
+   "password": "4YG2MgVd",
+   "name": "Teacher 08",
+   "dept": "AP"
+  },
+  {
+   "username": "teacher09",
+   "password": "sOhVdOCZ",
+   "name": "Teacher 09",
+   "dept": "TLE"
+  },
+  {
+   "username": "teacher10",
+   "password": "QSgZrOHF",
+   "name": "Teacher 10",
+   "dept": "TLE"
+  },
+  {
+   "username": "teacher11",
+   "password": "N3NdQJIu",
+   "name": "Teacher 11",
+   "dept": "Filipino"
+  },
+  {
+   "username": "teacher12",
+   "password": "5NRov82x",
+   "name": "Teacher 12",
+   "dept": "Filipino"
+  },
+  {
+   "username": "teacher13",
+   "password": "r7MHNXQx",
+   "name": "Teacher 13",
+   "dept": "MAPEH"
+  },
+  {
+   "username": "teacher14",
+   "password": "u5WAMoSN",
+   "name": "Teacher 14",
+   "dept": "MAPEH"
+  },
+  {
+   "username": "teacher15",
+   "password": "bEyo91DZ",
+   "name": "Teacher 15",
+   "dept": "ESP"
+  },
+  {
+   "username": "teacher16",
+   "password": "xOTPdMfl",
+   "name": "Teacher 16",
+   "dept": "ESP"
+  }
+ ],
+ "staff": [
+  {
+   "username": "staff01",
+   "password": "jTK3nbsB",
+   "name": "Staff 01",
+   "post": "Security Guard",
+   "spot": "Main Gate"
+  },
+  {
+   "username": "staff02",
+   "password": "HhiNeOo6",
+   "name": "Staff 02",
+   "post": "Tindera sa Canteen",
+   "spot": "Registrar"
+  },
+  {
+   "username": "staff03",
+   "password": "CfY8wryh",
+   "name": "Staff 03",
+   "post": "School Nurse",
+   "spot": "Clinic"
+  }
+ ]
+}

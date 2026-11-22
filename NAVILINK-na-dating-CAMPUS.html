@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>NAVILINK</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <section id="login">
+        <div class="lbox">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+                <div class="logo"><svg viewBox="0 0 30 38">
+                        <path d="M15 0C7 0 1 6 1 14c0 10 14 24 14 24s14-14 14-24C29 6 23 0 15 0z" fill="currentColor" />
+                        <circle cx="15" cy="14" r="5" fill="#fff" />
+                    </svg><span>NAVILINK</span></div>
+                <button type="button" class="pill" id="thm"
+                    style="border:1px solid var(--line);margin:0;font-size:.85rem"
+                    aria-label="Switch between light and dark mode"></button>
+            </div>
+            <div class="tag">Where Campus Life Meets Smart Navigation.</div>
+            <div class="roles" role="group" aria-label="User type">
+                <button class="role" data-r="admin" aria-pressed="false">Admin</button>
+                <button class="role" data-r="teacher" aria-pressed="false">Teaching</button>
+                <button class="role" data-r="staff" aria-pressed="false">Non-Teaching</button>
+                <button class="role" data-r="student" aria-pressed="true">Student</button>
+                <button class="role" data-r="guest" aria-pressed="false">Guest</button>
+            </div>
+            <div id="cred"><label for="u">Username</label><input id="u" autocomplete="username"><label
+                    for="p">Password</label>
+                <div class="pw"><input id="p" type="password" autocomplete="current-password"><button type="button"
+                        class="eye" aria-label="Show password" aria-pressed="false"></button></div>
+            </div>
+            <div id="gname" class="hide"><label for="g">Your name</label><input id="g" autocomplete="name"><label
+                    for="gp">Password</label>
+                <div class="pw"><input id="gp" type="password" autocomplete="off"><button type="button" class="eye"
+                        aria-label="Show password" aria-pressed="false"></button></div>
+            </div>
+            <div class="err" id="err" role="alert"></div>
+            <button class="btn" id="go" style="width:100%">Log in</button>
+        </div>
+    </section>
+    <script src="js/core.js"></script>
+    <script src="js/login.js"></script>
+</body>
+
+</html>

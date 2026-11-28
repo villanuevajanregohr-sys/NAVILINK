@@ -16,7 +16,6 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 DATABASE = os.path.join(BASE, 'navilink.db')
 PAGE = 'NAVILINK-na-dating-CAMPUS.html'
 GUEST_PASSWORD = 'guest123'
-MAPY_API_KEY = os.environ.get('MAPY_API_KEY', '')  
 STATUS = ('Enrolled', 'On leave', 'Dropped')
 SESSIONS = {}  
 
@@ -512,18 +511,33 @@ def delete_vault():
     return jsonify(success=True)
 
 
-@app.get('/api/config')
-@auth()
-def get_config():
-    return jsonify(config={'mapyKey': MAPY_API_KEY})
-
-
 # BCIHS map from OpenStreetMap 
 OSM_WAY = 351870185
 OVERPASS = 'https://overpass-api.de/api/interpreter'
 CAMPUS_FILE = os.path.join(BASE, 'campus.json')  
 WALK = {'footway', 'path', 'pedestrian', 'service', 'steps', 'living_street', 'residential',
-        'track', 'unclassified', 'corridor', 'tertiary', 'secondary', 'primary'}
+        'track', 'unclassified', 'corridor', 'tertiary', 'secondary', 'primary',
+        'cycleway', 'bridleway', 'platform', 'crossing'}
+FOOT_OK = ('yes', 'designated', 'permissive')  # any highway explicitly open to pedestrians counts as walkable
+
+
+def haversine(a, b):
+    """Great-circle distance in metres between two (lat, lng) pairs."""
+    p1, p2 = math.radians(a[0]), math.radians(b[0])
+    h = math.sin((p2 - p1) / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(math.radians(b[1] - a[1]) / 2) ** 2
+    return 2 * 6371008.8 * math.asin(min(1.0, math.sqrt(h)))
+
+
+def to_latlng(campus):
+    """Upgrade an old campus.json (metre offsets from an origin) to [lat, lng] with 10 decimals."""
+    if campus.get('format') == 'latlng' or 'origin' not in campus:
+        return campus
+    olat, olng = campus['origin']['lat'], campus['origin']['lng']
+    kx = 111320 * math.cos(math.radians(olat))
+    campus['nodes'] = {k: [round(olat - y / 110540, 10), round(olng + x / kx, 10)] for k, (x, y) in campus['nodes'].items()}
+    campus.pop('origin', None)
+    campus['format'] = 'latlng'
+    return campus
 
 
 def build_campus():
@@ -546,14 +560,13 @@ def build_campus():
     m = 0.0004  
     lat0, lat1 = min(n['lat'] for n in sp) - m, max(n['lat'] for n in sp) + m
     lon0, lon1 = min(n['lon'] for n in sp) - m, max(n['lon'] for n in sp) + m
-    olat, olng = (lat0 + lat1) / 2, (lon0 + lon1) / 2
     inside = lambda n: lat0 <= n['lat'] <= lat1 and lon0 <= n['lon'] <= lon1
-    proj = lambda n: ((n['lon'] - olng) * 111320 * math.cos(math.radians(olat)), -(n['lat'] - olat) * 110540)
+    proj = lambda n: (n['lat'], n['lon'])  # everything stays latitude/longitude (decimal degrees)
 
     verts, edges = {}, set()
     for w in ways:
         t = w.get('tags', {})
-        if t.get('highway') in WALK and t.get('foot') != 'no':
+        if (t.get('highway') in WALK or (t.get('highway') and t.get('foot') in FOOT_OK)) and t.get('foot') != 'no':
             ids = [i for i in w['nodes'] if i in nodes]
             for a, b in zip(ids, ids[1:]):
                 if inside(nodes[a]) and inside(nodes[b]):
@@ -567,7 +580,7 @@ def build_campus():
             pts = [proj(nodes[i]) for i in w['nodes'] if i in nodes]
             if pts:
                 raw.append(('building', t.get('name') or t.get('ref') or '',
-                            sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)))
+                            sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)))  # (lat, lng)
     for n in nodes.values():
         t = n.get('tags', {})
         if inside(n) and (t.get('entrance') or t.get('barrier') == 'gate'):
@@ -576,7 +589,7 @@ def build_campus():
             raw.append(('poi', t['name'], *proj(n)))
     raw.sort(key=lambda r: (r[0] != 'gate', r[1] == ''))
     counts, places = {}, []
-    for kind, name, x, y in raw[:60]:
+    for kind, name, x, y in raw[:60]:  # x = latitude, y = longitude
         if not name:
             counts[kind] = counts.get(kind, 0) + 1
             name = ('Gate ' if kind == 'gate' else 'Building ') + str(counts[kind])
@@ -592,15 +605,51 @@ def build_campus():
             out_places.append({'name': name, 'node': f'p{i}'})
         for i, (_, x, y) in enumerate(places):
             near = sorted((j for j in range(len(places)) if j != i),
-                          key=lambda j: math.hypot(places[j][1] - x, places[j][2] - y))[:3]
+                          key=lambda j: haversine((places[j][1], places[j][2]), (x, y)))[:3]
             edges.update((f'p{min(i, j)}', f'p{max(i, j)}') for j in near)
     else:
         for name, x, y in places:
-            node = min(verts, key=lambda k: math.hypot(verts[k][0] - x, verts[k][1] - y))
+            node = min(verts, key=lambda k: haversine(verts[k], (x, y)))
             out_places.append({'name': name, 'node': node})
-    return {'origin': {'lat': olat, 'lng': olng}, 'estimated': estimated,
-            'nodes': {k: [round(v[0], 1), round(v[1], 1)] for k, v in verts.items()},
+    return {'format': 'latlng', 'estimated': estimated,
+            'nodes': {k: [round(v[0], 10), round(v[1], 10)] for k, v in verts.items()},
             'edges': [list(e) for e in sorted(edges)], 'places': out_places}
+
+
+def merge_walkways(campus, old):
+    """Keep the walkways an admin drew by hand when the map is rebuilt from OpenStreetMap."""
+    walks = (old or {}).get('walkways') or []
+    for w in walks:
+        campus['nodes'].update(w.get('nodes', {}))
+        have = {tuple(sorted(e)) for e in campus['edges']}
+        for a, b in w.get('edges', []):
+            if a in campus['nodes'] and b in campus['nodes'] and tuple(sorted((a, b))) not in have:
+                campus['edges'].append([a, b])
+                have.add(tuple(sorted((a, b))))
+    if walks:
+        campus['walkways'] = walks
+    return campus
+
+
+@app.post('/api/campus')
+@auth('admin')
+def save_campus():
+    """Admin saved a map with hand-drawn walkways."""
+    c = body().get('campus')
+    ok = isinstance(c, dict) and isinstance(c.get('nodes'), dict) and c['nodes'] and isinstance(c.get('edges'), list)
+    if ok:
+        ok = all(isinstance(v, list) and len(v) == 2 and all(isinstance(x, (int, float)) for x in v) for v in c['nodes'].values())
+    if ok:
+        ok = all(isinstance(e, list) and len(e) == 2 and e[0] in c['nodes'] and e[1] in c['nodes'] for e in c['edges'])
+    if not ok:
+        return jsonify(success=False, message='That campus map is not valid.'), 400
+    keep = {k: c[k] for k in ('format', 'estimated', 'nodes', 'edges', 'places', 'walkways') if k in c}
+    keep['format'] = 'latlng'
+    with open(CAMPUS_FILE, 'w', encoding='utf-8') as f:
+        json.dump(keep, f)
+    log('Campus walkways updated')
+    db().commit()
+    return jsonify(success=True)
 
 
 @app.get('/api/campus')
@@ -609,13 +658,16 @@ def get_campus():
     refresh = request.args.get('refresh') == '1' and g.user['role'] == 'admin'
     if not refresh and os.path.exists(CAMPUS_FILE):
         with open(CAMPUS_FILE, encoding='utf-8') as f:
-            return jsonify(campus=json.load(f))
+            return jsonify(campus=to_latlng(json.load(f)))
     try:
         campus = build_campus()
+        if os.path.exists(CAMPUS_FILE):
+            with open(CAMPUS_FILE, encoding='utf-8') as f:
+                campus = merge_walkways(campus, json.load(f))
 
     except Exception as e:
         # Fallback pag nahulog if offline
-        fallback = {
+        fallback = to_latlng({
             'origin': {'lat': 13.7553417, 'lng': 121.0545275},
             'estimated': True,
             'nodes': {
@@ -642,7 +694,7 @@ def get_campus():
                 {'name': 'School Canteen', 'node': 'canteen'},
                 {'name': 'Covered Court / Gymnasium', 'node': 'gym'}
             ]
-        }
+        })
         return jsonify(campus=fallback)
 
     with open(CAMPUS_FILE, 'w', encoding='utf-8') as f:
